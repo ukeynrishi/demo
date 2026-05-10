@@ -1,0 +1,263 @@
+.mac-book-pro-16-1,
+.mac-book-pro-16-1 * {
+    box-sizing: border-box;
+}
+
+.mac-book-pro-16-1 {
+    background: linear-gradient(269.18deg, rgba(234, 234, 234, 1.00) 0%, rgba(185, 185, 185, 1.00) 100%);
+    height: 2300px;
+    position: relative;
+    overflow: hidden;
+}
+
+.air-pods-max {
+    color: rgba(255, 255, 255, 0.50);
+    text-align: left;
+    font-family: -apple-system, BlinkMacSystemFont,"Segeo UI", Roboto, Arial, sans-serif;
+    font-size: 319.84521484375px;
+    line-height: 247.82px;
+    letter-spacing: -0.05em;
+    font-weight: 400;
+    position: absolute;
+    left: -35px;
+    top: 231px;
+    width: 788.58px;
+    height: 804px;
+}
+
+.rectangle-1 {
+    width: 610.01px;
+    height: 640px;
+    position: absolute;
+    left: 125px;
+    top: 273px;
+    box-shadow: 0px 0px 98.92px 0px rgba(209, 209, 209, 1.00);
+    object-fit: cover;
+}
+
+.air-pods-max2 {
+    color: #373737;
+    text-align: left;
+    font-family: -apple-system, BlinkMacSystemFont,"Segeo UI", Roboto, Arial, sans-serif;
+    font-size: 99.05165100097656px;
+    line-height: 90px;
+    letter-spacing: -0.03em;
+    font-weight: 400;
+    position: absolute;
+    left: 754px;
+    top: 250px;
+}
+
+.rectangle-2 {
+    width: 1074.81px;
+    height: 1035px;
+    position: absolute;
+    left: 833px;
+    top: 115px;
+    overflow: visible;
+    object-fit: cover;
+}
+
+.superior-sound-down-to-a-science-transformed-by-the-h-2-chip-air-pods-max-2-deliver-more-stunningly-detailed-high-fidelity-audio-a-new-high-dynamic-range-amplifier-adds-even-more-headroom-used-by-the-custom-built-driver-to-reveal-richer-bass-more-natural-vocals-and-precise-instrument-localisation-across-a-wider-soundstage {
+    color: #727272;
+    text-align: left;
+    position: absolute;
+    left: 754px;
+    top: 593px;
+    width: 480px;
+}
+
+.superior-sound-down-to-a-science-transformed-by-the-h-2-chip-air-pods-max-2-deliver-more-stunningly-detailed-high-fidelity-audio-a-new-high-dynamic-range-amplifier-adds-even-more-headroom-used-by-the-custom-built-driver-to-reveal-richer-bass-more-natural-vocals-and-precise-instrument-localisation-across-a-wider-soundstage-span {
+    font-family: 'SfPro-Medium', sans-serif;
+    font-size: 33.88794708251953px;
+    line-height: 29.08px;
+    letter-spacing: -0.03em;
+    font-weight: 500;
+}
+
+.superior-sound-down-to-a-science-transformed-by-the-h-2-chip-air-pods-max-2-deliver-more-stunningly-detailed-high-fidelity-audio-a-new-high-dynamic-range-amplifier-adds-even-more-headroom-used-by-the-custom-built-driver-to-reveal-richer-bass-more-natural-vocals-and-precise-instrument-localisation-across-a-wider-soundstage-span2 {
+    font-family: 'SfPro-Heavy', sans-serif;
+    font-size: 33.88794708251953px;
+    line-height: 29.08px;
+    letter-spacing: -0.03em;
+    font-weight: 400;
+}
+
+.superior-sound-down-to-a-science-transformed-by-the-h-2-chip-air-pods-max-2-deliver-more-stunningly-detailed-high-fidelity-audio-a-new-high-dynamic-range-amplifier-adds-even-more-headroom-used-by-the-custom-built-driver-to-reveal-richer-bass-more-natural-vocals-and-precise-instrument-localisation-across-a-wider-soundstage-span3 {
+    font-family: 'SfUiText-Regular', sans-serif;
+    font-size: 15.395580291748047px;
+    line-height: 16.76px;
+    letter-spacing: -0.03em;
+    font-weight: 400;
+}
+
+.group-1 {
+    position: absolute;
+    inset: 0;
+}
+
+.rectangle-3 {
+    background: #d9d9d9;
+    border-radius: 42.28px;
+    border-style: solid;
+    border-color: #727272;
+    border-width: 1px;
+    width: 195px;
+    height: 84.56px;
+    position: absolute;
+    left: 735px;
+    top: 778px;
+}
+
+.read-more {
+    color: #727272;
+    text-align: left;
+    font-family: 'SfUiText-Regular', sans-serif;
+    font-size: 19.75135612487793px;
+    line-height: 21.51px;
+    letter-spacing: -0.03em;
+    font-weight: 400;
+    position: absolute;
+    left: 784.87px;
+    top: 809.8px;
+    width: 95.26px;
+    height: 17.78px;
+}
+
+.frame-1 {
+    display: flex;
+    flex-direction: row;
+    gap: 39.65px;
+    align-items: center;
+    justify-content: flex-start;
+    position: absolute;
+    left: 1167px;
+    top: 45px;
+}
+
+.products {
+    color: #727272;
+    text-align: left;
+    font-family: 'SfUiText-Regular', sans-serif;
+    font-size: 17.309839248657227px;
+    line-height: 18.85px;
+    letter-spacing: -0.03em;
+    font-weight: 400;
+    position: relative;
+}
+
+.prices {
+    color: #727272;
+    text-align: left;
+    font-family: 'SfUiText-Regular', sans-serif;
+    font-size: 17.309839248657227px;
+    line-height: 18.85px;
+    letter-spacing: -0.03em;
+    font-weight: 400;
+    position: relative;
+}
+
+.overview {
+    color: #727272;
+    text-align: left;
+    font-family: 'SfUiText-Regular', sans-serif;
+    font-size: 17.309839248657227px;
+    line-height: 18.85px;
+    letter-spacing: -0.03em;
+    font-weight: 400;
+    position: relative;
+}
+
+.contacts {
+    color: #727272;
+    text-align: left;
+    font-family: 'SfUiText-Regular', sans-serif;
+    font-size: 17.309839248657227px;
+    line-height: 18.85px;
+    letter-spacing: -0.03em;
+    font-weight: 400;
+    position: relative;
+}
+
+.rectangle-5 {
+    background: #ffffff;
+    width: 1738.67px;
+    height: 1150px;
+    position: absolute;
+    left: -5px;
+    top: 1150px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.rectangle-6 {
+    width: 573.53px;
+    height: 999px;
+    position: absolute;
+    left: 167px;
+    top: 1225px;
+    object-fit: cover;
+}
+
+.sounds-like-an-epiphany {
+    color: #d6e7f3;
+    text-align: left;
+    font-family: 'SfPro-Bold', sans-serif;
+    font-size: 112.57142639160156px;
+    line-height: 98.5px;
+    letter-spacing: -0.03em;
+    font-weight: 700;
+    position: absolute;
+    left: 582px;
+    top: 1379px;
+}
+
+.improved-active-noise-cancellation-1-now-powered-by-the-h-2-chip-air-pods-max-2-get-more-immersive-by-reducing-even-more-undesirable-noise-up-to-1-5-x-more-active-noise-cancellation-than-the-previous-generation-new-computational-audio-algorithms-counter-more-external-sound-with-equal-anti-noise-without-compromising-sound-quality {
+    text-align: left;
+    font-family: 'SfPro-Regular', sans-serif;
+    font-size: 25.69661521911621px;
+    line-height: 25.43px;
+    letter-spacing: -0.03em;
+    font-weight: 400;
+    position: absolute;
+    left: 846px;
+    top: 1669px;
+    width: 655px;
+}
+
+.improved-active-noise-cancellation-1-now-powered-by-the-h-2-chip-air-pods-max-2-get-more-immersive-by-reducing-even-more-undesirable-noise-up-to-1-5-x-more-active-noise-cancellation-than-the-previous-generation-new-computational-audio-algorithms-counter-more-external-sound-with-equal-anti-noise-without-compromising-sound-quality-span {
+    color: #255678;
+}
+
+.improved-active-noise-cancellation-1-now-powered-by-the-h-2-chip-air-pods-max-2-get-more-immersive-by-reducing-even-more-undesirable-noise-up-to-1-5-x-more-active-noise-cancellation-than-the-previous-generation-new-computational-audio-algorithms-counter-more-external-sound-with-equal-anti-noise-without-compromising-sound-quality-span2 {
+    color: #889fb0;
+}
+
+.improved-active-noise-cancellation-1-now-powered-by-the-h-2-chip-air-pods-max-2-get-more-immersive-by-reducing-even-more-undesirable-noise-up-to-1-5-x-more-active-noise-cancellation-than-the-previous-generation-new-computational-audio-algorithms-counter-more-external-sound-with-equal-anti-noise-without-compromising-sound-quality-span3 {
+    color: #889fb0;
+    text-decoration: underline;
+}
+
+.group-2 {
+    position: absolute;
+    inset: 0;
+}
+
+.rectangle-7 {
+    background: #f3f3f3;
+    border-radius: 36.86px;
+    width: 83.75px;
+    height: 74px;
+    position: absolute;
+    left: 846px;
+    top: 1908px;
+}
+
+.system-uicons-arrow-right {
+    width: 41.88px;
+    height: 41.88px;
+    position: absolute;
+    left: 866.65px;
+    top: 1924.06px;
+    overflow: visible;
+    aspect-ratio: 1;
+}
